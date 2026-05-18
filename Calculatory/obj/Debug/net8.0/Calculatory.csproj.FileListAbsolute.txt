@@ -1,0 +1,14 @@
+C:\Users\70358967406\Documents\Project - 2\Calculatory\bin\Debug\net8.0\Calculatory.exe
+C:\Users\70358967406\Documents\Project - 2\Calculatory\bin\Debug\net8.0\Calculatory.deps.json
+C:\Users\70358967406\Documents\Project - 2\Calculatory\bin\Debug\net8.0\Calculatory.runtimeconfig.json
+C:\Users\70358967406\Documents\Project - 2\Calculatory\bin\Debug\net8.0\Calculatory.dll
+C:\Users\70358967406\Documents\Project - 2\Calculatory\bin\Debug\net8.0\Calculatory.pdb
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.AssemblyInfoInputs.cache
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.AssemblyInfo.cs
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.csproj.CoreCompileInputs.cache
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.dll
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\refint\Calculatory.dll
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.pdb
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\Calculatory.genruntimeconfig.cache
+C:\Users\70358967406\Documents\Project - 2\Calculatory\obj\Debug\net8.0\ref\Calculatory.dll
